@@ -1,0 +1,15 @@
+{
+    "name": "ussam/mvc",
+    "autoload": {
+        "psr-4": {
+            "app\\": "./"
+        }
+    },
+    "authors": [
+        {
+            "name": "oussama",
+            "email": "o.belfassi7993@uca.ac.ma"
+        }
+    ],
+    "require": {}
+}
