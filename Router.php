@@ -44,7 +44,6 @@ class Router
 
     public function renderView($view, $params = [])
     {
-
         foreach ($params as $key => $value) {
             $$key = $value;
         }
