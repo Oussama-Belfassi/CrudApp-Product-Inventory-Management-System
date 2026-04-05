@@ -1,6 +1,6 @@
-.idea 
-vendor
-database.php
-.env
-.vscode
-Router.php
+.idea/          # PHPStorm IDE folder
+vendor/         # Composer dependencies
+database.php    # Database config (sensitive info)
+.env            # Environment variables (passwords, keys)
+.vscode/        # VS Code editor folder
+Router.php      # Your Router file
