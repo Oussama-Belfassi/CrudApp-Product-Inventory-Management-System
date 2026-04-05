@@ -3,4 +3,8 @@ vendor/         # Composer dependencies
 database.php    # Database config (sensitive info)
 .env            # Environment variables (passwords, keys)
 .vscode/        # VS Code editor folder
+<<<<<<< HEAD
 Router.php      # Your Router file
+=======
+Router.php      # Router file
+>>>>>>> 5caec0de3f44aefc544b95dd990fd8b4b25fdaf9
